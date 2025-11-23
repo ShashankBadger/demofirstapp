@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trustly Demo Page</title>
+	</head>
+	<body>
+		<h2>Add to number</h2>
+		<form method="post">
+            <label for="number1">Number 1:</label>
+            <input type="number" id="num1" name="num1" required>
+            <br>
+            <label for="number2">Number 2:</label>
+            <input type="number" id="num2" name="num2" required>
+            <br>
+				<button formaction="/add" type="submit">Add</button>
+			    <button formaction="/subtract" type="submit">Subtract</button>
+			    <button formaction="/multiply" type="submit">Multiply</button>
+			    <button formaction="/divide" type="submit">Divide</button>
+		</form>
+		<div th:if="${result != null}">
+            <p>Result: <span th:text="${result}"></span></p>
+			
+		</div>
+	</body>
+</html>
